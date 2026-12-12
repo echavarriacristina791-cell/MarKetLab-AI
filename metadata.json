@@ -1,0 +1,6 @@
+{
+  "name": "MARKETLAB AI – Laboratorio Inteligente de Mercadeo",
+  "description": "Plataforma educativa interactiva que integra ciencia, tecnología, investigación de mercados, análisis inteligente, simulador comercial y radar de noticias verificables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
